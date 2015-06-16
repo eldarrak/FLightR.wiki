@@ -1,6 +1,3 @@
 Welcome to the FLightR wiki!
-# Installation
 
-# Use of GeoLight to define twilight times
-
-# creating masks
+I will update details here, but for now I recommend to have a look at the [tree swallow example](https://github.com/eldarrak/FLightR/blob/master/examples/tree_swallow_BAS_tag_example/tree_swallow_analysis.Rmd).
