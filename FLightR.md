@@ -1,8 +1,6 @@
 Welcome to the FLightR wiki!
 
-I will update details here, but for now I recommend to have a look at the 
----------------
-Examples of packages use:
+I will update details here, but for now I recommend to have a look at the examples of packages use:
 
 1.  [tree swallow example with BAS tag](https://github.com/eldarrak/FLightR/blob/master/examples/tree_swallow_BAS_tag_example/tree_swallow_analysis.Rmd)
 2.  [black-tailed godwit example with Intigeo tag](https://github.com/eldarrak/FLightR/blob/master/examples/black-tailed%20godwit_Intigeo_tag_example/godwit_intigeo_analysis.Rmd)
