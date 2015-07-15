@@ -1,1 +1,1 @@
-back to [Main](wiki/FLightR)
+back to [Main](FLightR)
