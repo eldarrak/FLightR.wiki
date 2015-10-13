@@ -6,3 +6,5 @@ I will update details here, but for now I recommend to have a look at the exampl
 2.  [black-tailed godwit example with Intigeo tag](https://github.com/eldarrak/FLightR/blob/master/examples/black-tailed%20godwit_Intigeo_tag_example/godwit_intigeo_analysis.Rmd)
 
 Do not know what the difference between BAS and Intigeo is? In short intigeo are being currently produced by Migrate Technology Ltd, and measure data up to very high sun elevation angles, BAS tags are the old ones produced inititally by British Antarctic Survey, then by Migrate Technology (till ~2013) and Lotek (still available) and measured data at the low sun angles (with maximum written at 64). More on the tag specific differences can be found [here](setting-up-tag-specific-boundaries).
+
+There is some description on how to look at the specific parts of the output [here](https://github.com/eldarrak/FLightR/wiki/Exploring-results-object).
