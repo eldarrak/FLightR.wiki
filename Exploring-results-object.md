@@ -1,4 +1,4 @@
-This are still short notes, that will (hopefully develop into detailed description).
+This are still short notes, that will (hopefully) develop into detailed description.
 
 Let's imagine we have ran that analysis and want to think see what we have in the results.
 
