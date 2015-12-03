@@ -1,4 +1,4 @@
-This are still short notes, that will (hopefully) develop into detailed description.
+These are short notes, that will (hopefully) develop into detailed description.
 
 Let's imagine we have ran that analysis and want to think see what we have in the results.
 
@@ -11,7 +11,7 @@ List of 5
  $ Spatial    :List of 5 # Here you can find grid parameters and also the spatial likelihoods estimated before model runs.
  $ Calibration:List of 3 #these are calibration data, that you will not normally use
  $ Data       :List of 2 #original data
- $ Results    :List of 9 #yeah, this is what you are nornally interested in
+ $ Results    :List of 9 #yeah, this is what you are normally interested in
 ```
 # Plotting spatial likelihood for a specific twilight
 ```{r}
