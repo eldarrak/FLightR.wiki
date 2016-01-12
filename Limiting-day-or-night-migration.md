@@ -39,7 +39,7 @@ b= Sys.time()
 b-a
 save(Result, file="Result.nocturnal.migration.RData")
 ```
-# Scenario 2 - no movement model
+## Scenario 2 - no movement model
 We can just multiply probabilities of neighboring dusks and dawns. This will definitely be less precise than scenario 1, as we will not use the rest of the points to improve the positions.
 
 
