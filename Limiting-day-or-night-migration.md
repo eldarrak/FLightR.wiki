@@ -42,5 +42,47 @@ save(Result, file="Result.nocturnal.migration.RData")
 ## Scenario 2 - no movement model
 We can just multiply probabilities of neighboring dusks and dawns. This will definitely be less precise than scenario 1, as we will not use the rest of the points to improve the positions.
 
+```{r}
+Days<-all.in$Indices$Main.Index$Biol.Prev[all.in$Indices$Main.Index$proposal.index=='Dusk']
+if (Days[1]==1) Days<-Days[-1] # we want to exclude day if we started from the evening
+```
+### plot
+my.golden.colors <- colorRampPalette(c("white","#FF7100"))
+par(mfrow=c(3,3), ask=T)
+for (t in 1:length(Days)) {
+  # ok now I want to see how stable my estimates are.
+  Distribution<-apply(all.in$Spatial$Phys.Mat[,(Days[t]-1):Days[t]],1,  FUN=prod)
+  Max<-which.max(Distribution)
+  image.plot(as.image(Distribution,
+             x=all.in$Spatial$Grid[,1:2], nrow=60, ncol=60),
+             col=my.golden.colors(64), main=paste(mean(all.in$Indices$Matrix.Index.Table$time[(Days[t]-1):Days[t]])))
+  abline(h=all.in$Spatial$Grid[ Max,2])
+  abline(v=all.in$Spatial$Grid[ Max,1])
+  library(maps)
+  map('world', add=T)
+  map('state', add=T)
+}
+```
+
+## get daily Modes
+```{r}
+no_movement_model<-data.frame()
+
+for (t in 1:length(Days)) {
+  # ok now I want to see how stable my estimates are.
+  Distribution<-apply(all.in$Spatial$Phys.Mat[,(Days[t]-1):Days[t]],1,  FUN=prod)
+  Max<-which.max(Distribution)
+ 
+  no_movement_model<-rbind(no_movement_model, data.frame(Lon=all.in$Spatial$Grid[ Max,1], Lat=all.in$Spatial$Grid[ Max,2], Time=mean(all.in$Indices$Matrix.Index.Table$time[(Days[t]-1):Days[t]])))
+  
+}
+```
+### plot daily modes by latitude
+```{r}
+par(mfrow=c(1,2))
+plot(Lon~Time, data=no_movement_model, pch="+")
+plot(Lat~Time, data=no_movement_model, pch="+")
+```
+of course Scenario 2 results are much worse than Scenario 1.
 
 
