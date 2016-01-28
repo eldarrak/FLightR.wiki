@@ -1,5 +1,7 @@
-  Current implementation of FLightR (0.3.6) uses a lot of RAM for the particle filter. If you have got this message it means you have somehow decrease it (or move to a better workstation). There are two main solutions:
-## Decrease spatial extent.
+Current implementation of FLightR (0.3.6) uses a lot of RAM for the particle filter. If you have got this message it means you have somehow decrease it (or move to a better workstation). There are two main solutions, decrease spatial extent 
+or amount of threads particle filter uses:
+
+## Decrease spatial extent
 
 a) just change xlim, ylim.
 
@@ -20,7 +22,8 @@ points(Grid[Grid[,1:2], pch=".", col="red", cex=2)
 _Note: that the same function can be used to create behavioural masks._
 
 c) Draw a polygon based on your prior knowledge and exclude points that are not in the polygon (function `over()` works fine for this).
-## Decrease amount of threads.
+
+## Decrease amount of threads
 R does not have shared RAM, so each of the threads will use separate chink of RAM. Before running particle filter (`run.particle.filter()`) we select how many threads we want to use with a function:
 ```
 Threads= detectCores()-1
